@@ -1,0 +1,30 @@
+# ---- Secrets (NEVER commit) ----
+.env
+.env.*
+!.env.example
+*.secret
+credentials.json
+
+# ---- Scraped data (do not publish) ----
+reddit.db
+reddit.db-shm
+reddit.db-wal
+*.db
+*.db-shm
+*.db-wal
+output/
+logs/
+
+# ---- Internal working docs (keep private) ----
+reddit-api-access-request.md
+PRD-oauth-migration.md
+CLAUDE.md
+
+# ---- Node ----
+node_modules/
+
+# ---- OS / mount / editor cruft ----
+.DS_Store
+.fuse_hidden*
+.claude/
+*.log

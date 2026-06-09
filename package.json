@@ -1,0 +1,14 @@
+{
+  "name": "reddit-scraper",
+  "version": "1.0.0",
+  "description": "Daily Reddit subreddit scraper using public JSON API",
+  "main": "scraper.js",
+  "scripts": {
+    "start": "node scraper.js"
+  },
+  "license": "UNLICENSED",
+  "private": true,
+  "dependencies": {
+    "better-sqlite3": "^12.9.0"
+  }
+}
